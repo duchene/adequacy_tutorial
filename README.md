@@ -1,13 +1,18 @@
 ---
-author: "David Duchêne"
-beastversion: 2.4.2
+author: David Duchêne
 layout: tutorial
-level: Professional
 permalink: /:path/:basename:output_ext
 subtitle: Assessing clock and substitution models
-beastversion: 2.4.x
 title: Model adequacy using BEAST2
 tutorial: adequacy_tutorial
+beastversion_tutorial: 2.4.x
+workflow: Validation
+status: current
+keywords:
+- model adequacy
+- substitution models
+- molecular clock
+- posterior prediction
 ---
 
 # Background
